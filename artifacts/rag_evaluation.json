@@ -1,0 +1,93 @@
+{
+  "backend": "TF-IDF cosine retrieval",
+  "generation_requested": false,
+  "generated_answers": 0,
+  "dataset": "Hand-written fictional policy and evaluation questions, not an external benchmark.",
+  "cases": [
+    {
+      "question": "How do you calculate reorder point?",
+      "expected": "lead-time demand plus safety stock",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "What is safety stock for forecast uncertainty?",
+      "expected": "buffer for forecast uncertainty",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "Which forecast horizons are supported?",
+      "expected": "7, 15, 30, 60 and 90",
+      "hit_at_1": false,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "What is WAPE forecast error?",
+      "expected": "total absolute forecast error",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "Does recursive forecasting use future actual sales?",
+      "expected": "do not use future actual sales",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "Who approves suggested order quantities?",
+      "expected": "planner approval",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "What is the SKU-101 model evaluation WAPE?",
+      "expected": "29.96%",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "What should planning report record?",
+      "expected": "forecast horizon",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    }
+  ],
+  "hit_at_1": 0.875,
+  "hit_at_4": 1.0,
+  "answer_match": 1.0,
+  "citation_ids_valid": 1.0,
+  "expected_evidence_cited": 1.0
+}

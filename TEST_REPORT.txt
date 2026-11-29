@@ -1,0 +1,5 @@
+V4 verification — sales-inventory-forecasting
+7/7 unit and API tests passed in build environment. Includes offline retrieval, citation validity, abstention, simulated Gemini HTTP response and invalid-citation fallback. Existing ML/auth tests passed.
+JavaScript syntax checks passed.
+Offline evaluation: 8 handwritten questions; Hit@1 87.5%; Hit@4 100.0%; extractive answer match 100.0%; citation IDs valid 100.0%. Not a live LLM or independent benchmark.
+Advanced LangChain, FAISS, Sentence Transformers / Hugging Face integration code included; dependency installation was unavailable in the build environment. Live Gemini not called. V4 browser/Windows, Docker and deployment unverified. UI_PREVIEW.png is from V3.
